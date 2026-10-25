@@ -1,45 +1,45 @@
-# 🌌 Game Lore: O Segredo do Abismo & As Facções
+# 🌌 Game Lore: The Secret of the Abyss & The Factions
 
-O universo de **Space Tides** é moldado por um conflito milenar em torno de uma verdade esquecida e ocultada pelas potências estelares.
-
----
-
-## 🪱 O Segredo do Abismo: A Besta Neutra e a Rainha Anciã
-
-No epicentro dessa guerra ideológica, biológica e econômica, jaz a **"Besta Neutra"** — uma entidade colossal, do tamanho de uma complexa estação espacial. 
-
-O que as facções menores ignoram é que esta criatura senciente e ancestral é, na verdade, a **Rainha de uma espécie pré-estelar quase extinta**. As abominações titânicas que surgem subitamente nas frentes de combate causando devastação em massa não são invasores irracionais: são suas **operárias**, dispersando-se pelas estrelas em um ciclo de vida biológico terrível, fascinante e incompreendido.
+The universe of **Space Tides** is shaped by a millenary conflict revolving around a forgotten truth hidden by galactic superpowers.
 
 ---
 
-## ☀️ A Dinastia Solaris e o Falso Deus
+## 🪱 The Secret of the Abyss: The Neutral Beast & The Ancient Queen
 
-> *"Eles não alcançaram os deuses; apenas roubaram a carapaça de um monstro e a chamaram de santidade."*
+At the epicenter of this ideological, biological, and economic war lies the **"Neutral Beast"** — a colossal entity the size of a complex space station.
 
-* **Origem & Crença**: Há incontáveis eras, os primeiros exploradores da Dinastia Solaris entraram em contato com a Besta Anciã. Aterrorizados e maravilhados com sua magnitude biológica, coroaram-na como o **Deus Criador do Universo**. A Dinastia se consolidou como uma monarquia escravocrata absoluta, regida pelo orgulho inconteste, pelo direito divino e por tradições intocáveis.
-* **Tecnologia & Arsenal**: Os temíveis **feixes contínuos de plasma** e suas couraças colossais e quase impenetráveis não foram fruto de invenção humana, mas sim extraídos e adaptados diretamente da biologia da Besta Anciã ao longo de milênios.
-* **Doutrina Militar**: Estagnação dourada. Convictos de que atingiram a perfeição divina, os Solaris não pesquisam novas tecnologias e recusam-se a adaptar táticas. Confiando no poder bruto desmedido e no fato de possuírem **de longe o exército mais numeroso da galáxia**, utilizam sua pompa para mascarar uma lenta e inexorável perda de controle prático sobre o cosmos.
+What lesser factions fail to grasp is that this sentient, primordial creature is actually the **Queen of an ancient and nearly extinct species**. The titanic abominations that emerge abruptly on battlefronts, wreaking catastrophic destruction, are not mindless invaders: they are merely her **worker drones**, spreading across the stars in a terrifying, misunderstood biological life cycle.
 
 ---
 
-## 💠 O Coletivo Nexus e a Mão Invisível
+## ☀️ The Solaris Dynasty and the False God
 
-> *"Quando a fé cega os homens, o cálculo e o mercado herdam as estrelas."*
+> *"They did not commune with the divine; they merely harvested the carapace of a beast and proclaimed it holy."*
 
-* **Origem & Pragmatismo**: Nascidos da burguesia das estrelas — uma união de corporações mercantis, engenheiros e cientistas —, o Coletivo Nexus personifica o pragmatismo absoluto, livre de superstições ou fanatismos religiosos.
-* **A Ascensão Sangrenta**: O Nexus consolidou seu império através do massacre: quando uma rebelião em massa de escravos quase derrubou a Dinastia Solaris, o Coletivo ofereceu uma intervenção cirúrgica e letal. Em troca do massacre meticuloso dos escravos rebelados, o Nexus exigiu e garantiu o **monopólio irrestrito das rotas comerciais galácticas** e a **exclusividade nas pesquisas sobre os restos da Besta**.
-* **Engenharia Reversa & Supremacia Tecnológica**: Ao dissecar os destroços das operárias da Rainha, cientistas do Nexus demoliram a farsa da divindade Solaris. Através de engenharia reversa de ponta, desenvolveram:
-  - **Escudos Regenerativos**: Capazes de dissipar os pesados feixes de laser contínuos da Dinastia.
-  - **Mísseis Guiados Perfurantes**: Projetados especificamente com ogivas de alta penetração para estraçalhar as carapaças quitinosas das operárias neutras.
-* **Doutrina Militar**: Possuem a menor frota em número bruto, mas detêm a indiscutível **supremacia tecnológica, bélica e estratégica**. Desprezam o fardo de administrar planetas, desde que o fluxo de créditos e pesquisas permaneça sob seu controle.
+* **Origins & Blind Faith**: Countless eras ago, the founders of the Solaris Dynasty made first contact with the Ancient Beast. Awestruck and terrified by its immense scale, they crowned it the **Creator God of the Universe**. The Dynasty solidified into an absolute slaveholder monarchy, ruling across star systems under the banner of unyielding pride, divine right, and unrestricted tradition.
+* **Harvested Technology**: The Dynasty's feared **continuous plasma beams** and nearly impenetrable armor plates were never invented through scientific endeavor. Instead, they were extracted and adapted directly from the biological tissue of the Ancient Beast millennia ago.
+* **Military Stagnation**: Believing they attained divine perfection granted by their god, the Solaris stagnated. They refuse to develop new technologies or adapt their tactics, relying solely on overwhelming brute force and maintaining, by far, the most numerous military armada in the galaxy. Today, they stand as a majestic facade: their pomp and immense fleet barely conceal their loss of practical control over the cosmos.
 
 ---
 
-## 🏴‍☠️ A Aliança Outland e o Sangue do Mártir
+## 💠 The Nexus Collective and the Invisible Hand
 
-> *"Nossas naves são ferro-velho, mas nossos pilotos são livres."*
+> *"When religious fervor blinds the masses, calculation and commerce inherit the stars."*
 
-* **O Mártir Fundador**: Nascida nas cinzas da rebelião escrava esmagada. Quando o príncipe herdeiro do trono Solaris revoltou-se contra a hedionda escravidão do próprio povo, foi banido pela nobreza. Recusando o exílio, liderou os escravizados em um levante revolucionário que teria triunfado — se o Coletivo Nexus não houvesse sido contratado para massacrá-los. A queda do príncipe o transformou em mártir eterno.
-* **Composição & Táticas**: Uma coalizão resistente formada por sobreviventes, piratas e contrabandistas espaciais. Sem acesso a estaleiros industriais, constroem naves a partir de destroços e sucata estelar reaproveitada. Suas frotas são **extremamente velozes**, especializadas em guerrilha tática de ataque e fuga, manobras imprevisíveis e **pesado armamento balístico/cinético**.
-* **O Maior Segredo**: Governados democraticamente por um Conselho de Coalizão em mesa redonda. O que apenas o círculo mais íntimo sabe é que **a linhagem do príncipe mártir sobreviveu**. O legítimo herdeiro senta-se anonimamente entre os membros do conselho, tendo sua identidade oculta sob sigilo absoluto para evitar pretensões dinásticas e manter viva a chama republicana.
-* **O Pacto Sombrio**: Em uma cruel ironia, a sobrevivência dos Outlands depende de negociar com seus próprios algozes. Com frotas repletas de civis e refugiados, eles odeiam o Coletivo Nexus, mas aceitam missões de alto risco (espionagem clandestina, prospecção e contrabando) em troca dos créditos corporativos necessários para financiar a guerra perpétua contra a Dinastia Solaris.
+* **Origins & Pragmatism**: Born from a mercantile and scientific syndicate — the starfaring bourgeoisie —, the Nexus Collective represents absolute pragmatism, entirely liberated from religious dogma.
+* **Ascension Through Bloodshed**: The Collective rose through cold calculation. When the Solaris Dynasty faced a catastrophic mass rebellion by its enslaved millions, the Nexus offered its services. In exchange for orchestrating a precise, ruthless massacre of the rebel forces, the Collective demanded absolute monopoly over galactic trade routes and exclusive rights to research the secrets of the Beast.
+* **Reverse Engineering & Technological Supremacy**: By dissecting the wreckage of the Queen's worker drones, Nexus scientists shattered the myth of Solaris divinity. Through cutting-edge reverse engineering, they developed:
+  - **Regenerative Energy Shields**: Specifically tuned to disperse and withstand the heavy continuous plasma beams of the Dynasty.
+  - **Armor-Piercing Guided Missiles**: Engineered with specialized warheads designed to penetrate the dense chitinous carapaces of the neutral worker drones.
+* **Military Doctrine**: The Collective commands the smallest fleet in raw numbers, but holds undisputed **technological, tactical, and strategic supremacy**. They have no desire for the bureaucratic burden of governing planets, so long as profits and scientific discoveries continue to flow uninhibited.
+
+---
+
+## 🏴‍☠️ The Outland Alliance and the Martyr's Blood
+
+> *"Our hulls are scrap metal, but our pilots are free."*
+
+* **The Fallen Martyr**: Born from the ashes of the darkest chapter in Solaris history. Generations ago, the crown prince of the Solaris throne grew repulsed by the brutal slavery enforced upon his people and was exiled under intense pressure from high society. Refusing to yield, he launched a revolutionary coup leading the enslaved populace. He would have triumphed had it not been for the ruthless massacre orchestrated by the Nexus Collective. The rebel prince fell in battle, instantly immortalized as a martyr.
+* **Ranks & Guerilla Warfare**: Today, the Alliance is a tenacious rebel coalition of survivors, smugglers, and space pirates. Without access to state shipyards, they assemble high-speed combat vessels from salvaged debris and industrial scrap. Their ships are **extraordinarily fast**, built for hit-and-run guerilla tactics, high agility, and **heavy ballistic and kinetic weaponry**.
+* **The Deepest Secret**: The Alliance is governed by a democratic Coalition Council seated at a round table. What only the innermost circle knows is that **the martyr prince's royal bloodline survived**. The rightful heir sits anonymously among the council members, their true identity guarded with absolute secrecy to prevent dynastic delusions of grandeur and preserve the pure republican spirit of the resistance.
+* **The Dark Pact**: In a bitter irony, the survival of the Outlands depends on deals with their very executioners. Burdened with countless civilians and refugees, the rebels despise the Nexus Collective, yet are forced to accept dangerous clandestine contracts — reconnaissance, exploration, and smuggling — to secure the corporate funding necessary to sustain their endless war against the Solaris Dynasty.

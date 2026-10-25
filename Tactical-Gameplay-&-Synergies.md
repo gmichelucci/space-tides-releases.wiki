@@ -1,49 +1,49 @@
 # 🚀 Tactical Gameplay & Synergies
 
-O combate tático de **Space Tides** reflete diretamente os choques tecnológicos e biológicos descritos na lore canônica do universo. Cada facção opera com vantagens mecânicas distintas derivadas de sua história.
+Tactical combat in **Space Tides** directly mirrors the technological and biological clashes chronicled in galactic lore. Each faction commands distinct strategic advantages rooted in its narrative background.
 
 ---
 
-## ⚔️ Dinâmica das Três Facções & Tecnologias
+## ⚔️ Faction Doctrines & Weapon Systems
 
-### ☀️ Dinastia Solaris (Poder Bruto & Biotecnologia Ancestral)
-* **Estilo**: Formações colossais, linhas de frente impenetráveis e fogo contínuo concentrado.
-* **Armamento**: **Feixes Contínuos de Plasma** — causam dano sustentado severo e derretem alvos que permaneçam em sua linha de visão.
-* **Defesa**: **Couraças Biológicas Adaptadas** — extraídas da Besta Anciã, reduzem drasticamente o impacto de projéteis balísticos convencionais.
-* **Ponto Fraco**: Naves pesadas, lentas e vulneráveis a escudos regenerativos do Nexus e flanqueamentos rápidos dos Outlands.
-
----
-
-### 💠 Coletivo Nexus (Supremacia Tecnológica & Precisão Cirúrgica)
-* **Estilo**: Esquadrões de elite compactos, com alto investimento por unidade e escudos de ponta.
-* **Armamento**: **Mísseis Guiados Perfurantes** — projetados para furar carapaças biológicas, contornam defesas passivas e causam dano massivo focado.
-* **Defesa**: **Escudos Regenerativos** — absorvem e dispersam eficientemente os feixes de energia da Dinastia Solaris, regenerando-se após breves pausas de fogo.
-* **Ponto Fraco**: Alto custo operacional e fragilidade extrema caso os escudos sejam rompidos por armas cinéticas de saturação.
+### ☀️ The Solaris Dynasty (Brute Force & Ancient Bio-Engineering)
+* **Doctrine**: Colossal formations, impenetrable frontline battle lines, and sustained concentrated fire.
+* **Weaponry**: **Continuous Plasma Beams** — delivers sustained thermal energy damage that rapidly melts vessels remaining trapped in its line of fire.
+* **Armor**: **Harvested Biological Carapaces** — extracted from the Ancient Beast, drastically mitigating damage from standard kinetic ballistics.
+* **Weaknesses**: Heavy, sluggish hulls vulnerable to high-agility Outland flank maneuvers and advanced Nexus regenerative shielding.
 
 ---
 
-### 🏴‍☠️ Aliança Outland (Velocidade, Cinética & Guerrilha)
-* **Estilo**: Ataques de flanco ultrarrápidos, naves de sucata modificada e foco em volume de projéteis.
-* **Armamento**: **Balística & Canhões Cinéticos Pesados** — sobrecarregam escudos corporativos do Nexus através de saturação contínua de estilhaços.
-* **Defesa**: **Manobrabilidade & Fuga** — evitam o arco de mira dos lasers Solaris utilizando propulsores de sobrecarga improvisados.
-* **Ponto Fraco**: Cascos frágeis e sem blindagens sofisticadas; uma rajada direta de plasma Solaris pode vaporizar uma nave Outland desprevenida.
+### 💠 The Nexus Collective (Technological Supremacy & Surgical Precision)
+* **Doctrine**: Compact, elite task forces with high resource investment per hull and state-of-the-art defenses.
+* **Weaponry**: **Armor-Piercing Guided Missiles** — engineered to penetrate dense bio-carapaces, bypassing passive defenses to deliver catastrophic payload impacts.
+* **Defenses**: **Regenerative Energy Shields** — absorbs continuous plasma and energy beams efficiently, regenerating over brief pauses between weapon volleys.
+* **Weaknesses**: High construction and upgrade costs; extreme vulnerability once shield layers are breached by heavy kinetic saturation.
 
 ---
 
-## 🪱 As Operárias da Besta Neutra (Ameaça Emergente)
-
-Em determinadas batalhas e setores anômalos, as **operárias da Rainha Anciã** surgem nas frentes de combate como entidades neutras agressivas:
-* Não respondem a comandos táticos de jogadores.
-* Atacam a frota mais próxima ou com maior assinatura energética.
-* Requerem estratégias adaptativas de posicionamento: jogadores astutos podem manobrar o posicionamento de sua frota para induzir as operárias a colidirem primeiro contra as linhas inimigas.
+### 🏴‍☠️ The Outland Alliance (Speed, Ballistics & Guerilla Strikes)
+* **Doctrine**: Lightning-fast hit-and-run flanking, custom scrap vessels, and rapid ballistic saturation.
+* **Weaponry**: **Heavy Kinetic Autocannons & Railguns** — strips away high-tech corporate shielding through overwhelming projectile volume and shrapnel concussions.
+* **Defenses**: **Evasive Agility & Overdrive Thrusters** — evades heavy targeting arcs of Solaris capital ships using jury-rigged thruster bursts.
+* **Weaknesses**: Fragile, unarmored chassis; a single concentrated burst of Solaris plasma will disintegrate an exposed Outland vessel.
 
 ---
 
-## ♟️ Posicionamento no Grid Tático
+## 🪱 Worker Drones of the Neutral Beast (Emergent Hazard)
 
-1. **Vanguarda (Linha de Frente)**:
-   - Posicione naves com blindagem biológica Solaris ou tanques com escudos Nexus para absorver o foco inicial.
-2. **Flancos Exteriores**:
-   - Ideal para interceptores e fragatas Outland iniciarem vetores de contorno direto aos sistemas de suporte adversários.
-3. **Retaguarda de Suporte**:
-   - Naves de bombardeio com mísseis guiados Nexus e plataformas de reparo de nanites operando fora do alcance das operárias neutras.
+In certain high-risk sectors and anomalous battlefields, the **worker drones of the Ancient Queen** surface as aggressive neutral entities:
+* They operate outside player command and respond to neither faction.
+* They target the closest high-energy signature on the grid.
+* Astute fleet commanders can leverage deployment positioning to bait neutral swarms into colliding with enemy battle lines first.
+
+---
+
+## ♟️ Tactical Grid Deployment
+
+1. **Vanguard (Frontline)**:
+   - Deploy heavy Solaris bio-plated dreadnoughts or shielded Nexus cruisers to absorb initial volley focus.
+2. **Exterior Flanks**:
+   - Optimal deployment lane for agile Outland corvettes and interceptors to flank support ships and strike command carriers.
+3. **Rear Artillery & Support**:
+   - Long-range Nexus missile batteries, electronic countermeasures, and automated repair nanite bays placed safe from emergent neutral threats.
