@@ -1,29 +1,49 @@
 # 🚀 Tactical Gameplay & Synergies
 
-Space Tides merges the strategic depth of tactical auto-battlers with real-time space fleet combat.
+O combate tático de **Space Tides** reflete diretamente os choques tecnológicos e biológicos descritos na lore canônica do universo. Cada facção opera com vantagens mecânicas distintas derivadas de sua história.
 
 ---
 
-## ♟️ The Tactical Deployment Grid
+## ⚔️ Dinâmica das Três Facções & Tecnologias
 
-Battles are won before the first cannon fires:
-1. **Grid Placement**: Position heavy dreadnoughts and shield-absorbers in front rows to draw initial targeting.
-2. **Flank & Strike Positioning**: Interceptors and stealth corvettes deployed on exterior flanks can bypass frontline defense and hit high-value support ships.
-3. **Autonomous Execution**: Once deployment lock is engaged, the ship AI executes targeting loops, point-defense interception, and weapon cycling in real-time.
-
----
-
-## ⚔️ Weapon & Damage Types
-
-* **Kinetic Weaponry**: Devastating against bare hulls and armor plates, but heavily dissipated by magnetic deflector shields.
-* **Particle / Thermal Beams**: Melts shields rapidly, but suffers falloff against dense ablative hull armor.
-* **Point-Defense Flak**: Fires high-velocity rounds to intercept enemy ordnance, missiles, and agile strike-craft.
+### ☀️ Dinastia Solaris (Poder Bruto & Biotecnologia Ancestral)
+* **Estilo**: Formações colossais, linhas de frente impenetráveis e fogo contínuo concentrado.
+* **Armamento**: **Feixes Contínuos de Plasma** — causam dano sustentado severo e derretem alvos que permaneçam em sua linha de visão.
+* **Defesa**: **Couraças Biológicas Adaptadas** — extraídas da Besta Anciã, reduzem drasticamente o impacto de projéteis balísticos convencionais.
+* **Ponto Fraco**: Naves pesadas, lentas e vulneráveis a escudos regenerativos do Nexus e flanqueamentos rápidos dos Outlands.
 
 ---
 
-## 🧬 Pilot Implants & Synergies
+### 💠 Coletivo Nexus (Supremacia Tecnológica & Precisão Cirúrgica)
+* **Estilo**: Esquadrões de elite compactos, com alto investimento por unidade e escudos de ponta.
+* **Armamento**: **Mísseis Guiados Perfurantes** — projetados para furar carapaças biológicas, contornam defesas passivas e causam dano massivo focado.
+* **Defesa**: **Escudos Regenerativos** — absorvem e dispersam eficientemente os feixes de energia da Dinastia Solaris, regenerando-se após breves pausas de fogo.
+* **Ponto Fraco**: Alto custo operacional e fragilidade extrema caso os escudos sejam rompidos por armas cinéticas de saturação.
 
-Pilots can equip neural implants that modify entire fleet behaviors:
-- **Overdrive Cores**: Boosts weapon cooldown speed at the cost of slight shield regeneration delay.
-- **Nanite Repair Weaves**: Gradually restores hull integrity over the duration of long engagements.
-- **Targeting Algorithms**: Prioritizes lowest health enemy targets to force rapid tactical attrition.
+---
+
+### 🏴‍☠️ Aliança Outland (Velocidade, Cinética & Guerrilha)
+* **Estilo**: Ataques de flanco ultrarrápidos, naves de sucata modificada e foco em volume de projéteis.
+* **Armamento**: **Balística & Canhões Cinéticos Pesados** — sobrecarregam escudos corporativos do Nexus através de saturação contínua de estilhaços.
+* **Defesa**: **Manobrabilidade & Fuga** — evitam o arco de mira dos lasers Solaris utilizando propulsores de sobrecarga improvisados.
+* **Ponto Fraco**: Cascos frágeis e sem blindagens sofisticadas; uma rajada direta de plasma Solaris pode vaporizar uma nave Outland desprevenida.
+
+---
+
+## 🪱 As Operárias da Besta Neutra (Ameaça Emergente)
+
+Em determinadas batalhas e setores anômalos, as **operárias da Rainha Anciã** surgem nas frentes de combate como entidades neutras agressivas:
+* Não respondem a comandos táticos de jogadores.
+* Atacam a frota mais próxima ou com maior assinatura energética.
+* Requerem estratégias adaptativas de posicionamento: jogadores astutos podem manobrar o posicionamento de sua frota para induzir as operárias a colidirem primeiro contra as linhas inimigas.
+
+---
+
+## ♟️ Posicionamento no Grid Tático
+
+1. **Vanguarda (Linha de Frente)**:
+   - Posicione naves com blindagem biológica Solaris ou tanques com escudos Nexus para absorver o foco inicial.
+2. **Flancos Exteriores**:
+   - Ideal para interceptores e fragatas Outland iniciarem vetores de contorno direto aos sistemas de suporte adversários.
+3. **Retaguarda de Suporte**:
+   - Naves de bombardeio com mísseis guiados Nexus e plataformas de reparo de nanites operando fora do alcance das operárias neutras.
